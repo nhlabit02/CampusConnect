@@ -2,7 +2,7 @@
 require("dotenv").config();
 
 const express = require("express");
-const cors = require("cors");
+
 const path = require("path");
 const session = require("express-session");
 const db = require("./db");
@@ -21,10 +21,7 @@ if (!process.env.SESSION_SECRET) {
 }
 
 // Middleware
-app.use(cors({
-    origin: "http://localhost:3000",
-    credentials: true
-}));
+
 
 app.use(express.json());
 

@@ -57,11 +57,7 @@ app.use("/api/requests", requestRoutes);
 
 // Home Route
 app.get("/", (req, res) => {
-    res.json({
-        message: "Welcome to CampusConnect!",
-        project: "Campus Service Request Management System",
-        status: "Running Successfully"
-    });
+    res.redirect("/pages/login.html");
 });
 
 // Database Test

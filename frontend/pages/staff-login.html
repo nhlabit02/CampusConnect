@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staff Login | CampusConnect</title>
+    <link rel="stylesheet" href="../css/staff-login.css">
+</head>
+<body>
+
+    <div class="login-container">
+
+        <div class="login-card">
+
+            <div class="logo">
+                <span>CC</span>
+                <h2>CampusConnect</h2>
+            </div>
+
+            <h1>Staff Login</h1>
+
+            <p class="subtitle">
+                Login to manage your assigned service requests.
+            </p>
+
+            <form id="staffLoginForm">
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your staff email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter your password"
+                        required
+                    >
+                </div>
+
+                <p id="message"></p>
+
+                <button type="submit" id="loginBtn">
+                    Login as Staff
+                </button>
+
+            </form>
+
+            <p class="back-link">
+                <a href="login.html">Back to Student Login</a>
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="../js/staff-login.js"></script>
+
+</body>
+</html>

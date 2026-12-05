@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard | CampusConnect</title>
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">CC</div>
+                <h2>CampusConnect</h2>
+            </div>
+
+            <p class="menu-title">MAIN MENU</p>
+
+            <nav>
+                <a href="dashboard.html" class="nav-link active">
+                    Dashboard
+                </a>
+
+                <a href="my-requests.html" class="nav-link">
+                    My Requests
+                </a>
+
+                <a href="new-request.html" class="nav-link">
+                    New Request
+                </a>
+
+                <a href="my-profile.html" class="nav-link">
+                    My Profile
+                </a>
+
+                <!-- Request Analytics -->
+                <a href="request-analytics.html" class="nav-link">
+                    📊 Request Analytics
+                </a>
+
+                <!-- Rating & Review -->
+                <a href="rate-review.html" class="nav-link">
+                    ⭐ Rate & Review
+                </a>
+
+                <!-- My Ratings & Reviews -->
+                <a href="my-reviews.html" class="nav-link">
+                    ⭐ My Ratings & Reviews
+                </a>
+
+                <!-- Sidebar Notification Button -->
+                <button id="notificationBtnSidebar"
+                    class="nav-link notification-sidebar-btn"
+                    type="button">
+
+                    <span>🔔 Notifications</span>
+
+                    <span id="notificationCountSidebar"
+                        class="notification-count-sidebar">0</span>
+
+                </button>
+
+            </nav>
+
+            <button id="logoutBtn" class="logout-btn">
+                Logout
+            </button>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div>
+                    <h1>Student Dashboard</h1>
+                    <p>Campus Service Request Management System</p>
+                </div>
+
+                <div class="user-info">
+
+                    <!-- Top Notification Button -->
+                    <button id="notificationBtn"
+                        class="notification-btn"
+                        type="button">
+
+                        <span class="notification-icon">🔔</span>
+                        <span id="notificationCount"
+                            class="notification-count">0</span>
+
+                    </button>
+
+                    <!-- User Information -->
+                    <div class="avatar" id="userAvatar">S</div>
+                    <span id="topUserName">Student</span>
+
+                </div>
+
+            </header>
+
+            <!-- Notification Panel -->
+            <div id="notificationPanel"
+                class="notification-panel hidden">
+
+                <div class="notification-header">
+                    <h3>Notifications</h3>
+
+                    <button id="markAllReadBtn" type="button">
+                        Mark all as read
+                    </button>
+                </div>
+
+                <div id="notificationList" class="notification-list">
+
+                    <p class="no-notifications">
+                        No notifications yet.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Welcome Section -->
+            <section>
+
+                <div class="welcome-section">
+
+                    <h2>
+                        Welcome,
+                        <span id="welcomeName">Student</span>!
+                    </h2>
+
+                    <p>
+                        Manage your campus service requests
+                        from one place.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <!-- Statistics -->
+            <section class="stats-grid">
+
+                <div class="stat-card">
+                    <h3>Total Requests</h3>
+                    <p id="totalRequests">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Pending Requests</h3>
+                    <p id="pendingRequests">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Completed Requests</h3>
+                    <p id="completedRequests">0</p>
+                </div>
+
+            </section>
+
+            <footer>
+                © 2026 CampusConnect |
+                Campus Service Request Management System
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="../js/student-dashboard.js"></script>
+
+</body>
+</html>

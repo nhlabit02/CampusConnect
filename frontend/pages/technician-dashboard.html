@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technician Dashboard | CampusConnect</title>
+
+    <link rel="stylesheet" href="../css/technician-dashboard.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="brand">
+            <h2>CampusConnect</h2>
+            <p>Technician Panel</p>
+        </div>
+
+        <nav>
+            <a href="technician-dashboard.html" class="active">
+                Dashboard
+            </a>
+        </nav>
+
+        <button id="logoutBtn" class="logout-btn">
+            Logout
+        </button>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="dashboard-header">
+            <div>
+                <h1>Technician Dashboard</h1>
+                <p>Welcome, <span id="technicianName">Technician</span></p>
+            </div>
+        </header>
+
+        <!-- Technician Information -->
+        <section class="technician-info">
+            <h2>My Information</h2>
+
+            <p>Technician ID: <span id="technicianCode">Loading...</span></p>
+
+            <p>Working Field: <span id="workingField">Loading...</span></p>
+
+            <p>Availability: <span id="availability">Loading...</span></p>
+        </section>
+
+        <!-- Statistics -->
+        <section class="stats-container">
+
+            <div class="stat-card">
+                <h3>Total Assigned</h3>
+                <p id="totalAssigned">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>In Progress</h3>
+                <p id="inProgress">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Resolved</h3>
+                <p id="resolved">0</p>
+            </div>
+
+        </section>
+
+        <!-- Assigned Requests -->
+        <section class="requests-section">
+            <h2>My Assigned Requests</h2>
+
+            <div id="requestList">
+                <p>Loading assigned requests...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="../js/technician-dashboard.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Ratings & Reviews | CampusConnect</title>
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">CC</div>
+                <h2>CampusConnect</h2>
+            </div>
+
+            <p class="menu-title">MAIN MENU</p>
+
+            <nav>
+                <a href="dashboard.html" class="nav-link">
+                    Dashboard
+                </a>
+
+                <a href="my-requests.html" class="nav-link">
+                    My Requests
+                </a>
+
+                <a href="new-request.html" class="nav-link">
+                    New Request
+                </a>
+
+                <a href="my-profile.html" class="nav-link">
+                    My Profile
+                </a>
+
+                <!-- Request Analytics -->
+                <a href="request-analytics.html" class="nav-link">
+                    📊 Request Analytics
+                </a>
+
+                <a href="rate-review.html" class="nav-link">
+                    ⭐ Rate & Review
+                </a>
+
+                <a href="my-reviews.html" class="nav-link active">
+                    ⭐ My Ratings & Reviews
+                </a>
+
+                <!-- Notifications -->
+                
+<a href="notifications.html"
+    class="nav-link notification-sidebar-btn">
+
+    <span>🔔 Notifications</span>
+
+    <span id="notificationCountSidebar"
+        class="notification-count-sidebar">0</span>
+
+</a>
+
+
+            </nav>
+
+            <button id="logoutBtn" class="logout-btn">
+                Logout
+            </button>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div>
+                    <h1>My Ratings & Reviews</h1>
+                    <p>View all your submitted ratings and reviews.</p>
+                </div>
+
+                <div class="user-info">
+                    <div class="avatar" id="userAvatar">S</div>
+                    <span id="topUserName">Student</span>
+                </div>
+
+            </header>
+
+
+            <!-- My Reviews -->
+            <section class="content-card">
+
+                <div class="section-heading">
+                    <h2>Your Submitted Reviews</h2>
+
+                    <p>
+                        Here you can see the ratings and reviews
+                        you have submitted for completed service requests.
+                    </p>
+                </div>
+
+                <div id="myReviewsList" class="request-list">
+
+                    <div class="empty-state">
+                        <h3>Loading Your Reviews...</h3>
+                    </div>
+
+                </div>
+
+                <p id="myReviewsMessage" class="request-message"></p>
+
+            </section>
+
+
+            <footer>
+                © 2026 CampusConnect |
+                Campus Service Request Management System
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <script src="../js/my-reviews.js"></script>
+
+</body>
+</html>

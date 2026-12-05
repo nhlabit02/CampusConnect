@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Staff Dashboard | CampusConnect</title>
+
+    <link rel="stylesheet" href="../css/staff-dashboard.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="brand">
+                <span>CC</span>
+                <h2>CampusConnect</h2>
+            </div>
+
+            <p class="menu-label">STAFF MENU</p>
+
+            <nav>
+                <a href="#overview" class="active">Dashboard</a>
+                <a href="#requests">Assigned Requests</a>
+            </nav>
+
+            <button id="logoutBtn">Logout</button>
+
+        </aside>
+
+
+        <!-- Main Content -->
+
+        <main class="main-content">
+
+            <header class="top-header">
+
+                <div>
+                    <h1>Staff Dashboard</h1>
+                    <p>Campus Service Request Management System</p>
+                </div>
+
+                <div class="staff-info">
+                    <div id="staffAvatar">S</div>
+                    <span id="staffName">Staff</span>
+                </div>
+
+            </header>
+
+
+            <!-- Overview -->
+
+            <section id="overview">
+
+                <div class="welcome-section">
+
+                    <h2>
+                        Welcome, <span id="welcomeName">Staff</span>!
+                    </h2>
+
+                    <p>
+                        Manage your assigned campus service requests.
+                    </p>
+
+                </div>
+
+
+                <!-- Statistics -->
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <h3>Total Assigned Requests</h3>
+                        <p id="totalAssigned">0</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>Pending Requests</h3>
+                        <p id="pendingRequests">0</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>In Progress Requests</h3>
+                        <p id="inProgressRequests">0</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>Completed Requests</h3>
+                        <p id="completedRequests">0</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Assigned Requests -->
+
+            <section id="requests" class="content-card">
+
+                <h2>My Assigned Requests</h2>
+
+                <p class="section-description">
+                    View and manage the service requests assigned to you.
+                </p>
+
+                <div id="requestMessage"></div>
+
+                <div id="requestList">
+
+                    <p>Loading assigned requests...</p>
+
+                </div>
+
+            </section>
+
+
+            <footer>
+                © 2026 CampusConnect | Campus Service Request Management System
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <script src="../js/staff-dashboard.js"></script>
+
+</body>
+</html>

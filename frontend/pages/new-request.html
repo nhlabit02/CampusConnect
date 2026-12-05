@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Request | CampusConnect</title>
+    <link rel="stylesheet" href="../css/dashboard.css">
+
+    <style>
+        .request-form {
+            margin-top: 20px;
+            padding: 25px;
+            border: 1px solid #e0e7f0;
+            border-radius: 10px;
+            background: #ffffff;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccd6e4;
+            border-radius: 6px;
+            font-size: 14px;
+            font-family: inherit;
+        }
+
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .submit-request-btn {
+            padding: 12px 22px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .submit-request-btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .form-message {
+            margin: 15px 0;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">CC</div>
+                <h2>CampusConnect</h2>
+            </div>
+
+            <p class="menu-title">MAIN MENU</p>
+
+            <nav>
+                <a href="dashboard.html" class="nav-link">
+                    Dashboard
+                </a>
+
+                <a href="my-requests.html" class="nav-link">
+                    My Requests
+                </a>
+
+                <a href="new-request.html" class="nav-link active">
+                    New Request
+                </a>
+
+                <a href="my-profile.html" class="nav-link">
+                    My Profile
+                </a>
+
+                <!-- Request Analytics -->
+                <a href="request-analytics.html" class="nav-link">
+                    📊 Request Analytics
+                </a>
+
+                <a href="rate-review.html" class="nav-link">
+                    ⭐ Rate & Review
+                </a>
+
+                <a href="my-reviews.html" class="nav-link">
+                    ⭐ My Ratings & Reviews
+                </a>
+
+                <a href="notifications.html" class="nav-link">
+                    🔔 Notifications
+                </a>
+            </nav>
+
+            <button id="logoutBtn" class="logout-btn">
+                Logout
+            </button>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div>
+                    <h1>New Service Request</h1>
+                    <p>Submit a new campus service request.</p>
+                </div>
+
+                <div class="user-info">
+                    <div class="avatar" id="userAvatar">S</div>
+                    <span id="topUserName">Student</span>
+                </div>
+
+            </header>
+
+            <!-- Request Form -->
+            <section class="content-card">
+
+                <h2>Submit a Service Request</h2>
+
+                <p style="color:#64748b; font-size:13px; margin-top:8px;">
+                    Please provide accurate information about your problem.
+                </p>
+
+                <div class="request-form">
+
+                    <form id="requestForm">
+
+                        <div class="form-group">
+                            <label for="category">Select Category</label>
+
+                            <select id="category" name="category_id" required>
+                                <option value="">Loading categories...</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="requestTitle">Request Title</label>
+
+                            <input
+                                type="text"
+                                id="requestTitle"
+                                name="title"
+                                placeholder="Enter request title"
+                                maxlength="150"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="requestLocation">Campus Location</label>
+
+                            <input
+                                type="text"
+                                id="requestLocation"
+                                name="location"
+                                placeholder="Example: Block A, Room 301"
+                                maxlength="255"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="requestDescription">
+                                Problem Description
+                            </label>
+
+                            <textarea
+                                id="requestDescription"
+                                name="description"
+                                placeholder="Describe your problem in detail..."
+                                required></textarea>
+                        </div>
+
+                        <div id="formMessage" class="form-message" role="status"></div>
+
+                        <button
+                            type="submit"
+                            id="submitRequestBtn"
+                            class="submit-request-btn">
+                            Submit Request
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+            <footer>
+                © 2026 CampusConnect |
+                Campus Service Request Management System
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="../js/new-request.js"></script>
+
+</body>
+</html>

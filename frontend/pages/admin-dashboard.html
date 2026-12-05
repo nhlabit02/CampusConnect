@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | CampusConnect</title>
+
+    <link rel="stylesheet" href="../css/admin-dashboard.css">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">CC</div>
+            <h2>CampusConnect</h2>
+        </div>
+
+        <p class="menu-title">ADMIN MENU</p>
+
+        <nav>
+            <a href="admin-dashboard.html" class="nav-link active">
+                Dashboard
+            </a>
+
+            <a href="admin-requests.html" class="nav-link">
+                All Requests
+            </a>
+
+            <a href="admin-students.html" class="nav-link">
+                Students
+            </a>
+
+            <a href="admin-technicians.html" class="nav-link">
+                Technicians
+            </a>
+
+            <!-- Ratings & Reviews -->
+            <a href="admin-reviews.html" class="nav-link">
+                ⭐ Ratings & Reviews
+            </a>
+
+        </nav>
+
+        <button id="logoutBtn" class="logout-btn">
+            Logout
+        </button>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Topbar -->
+        <header class="topbar">
+
+            <div>
+                <h1>Admin Dashboard</h1>
+                <p>Campus Service Request Management System</p>
+            </div>
+
+            <div class="admin-info">
+                <div class="avatar" id="adminAvatar">A</div>
+                <span id="adminName">Admin</span>
+            </div>
+
+        </header>
+
+
+        <!-- Dashboard Overview -->
+        <section id="overview">
+
+            <div class="stats-grid">
+
+                <a href="admin-requests.html?status=All"
+                   class="stat-card"
+                   style="text-decoration: none; color: inherit; cursor: pointer;">
+
+                    <h3>Total Requests</h3>
+                    <p id="totalRequests">0</p>
+
+                </a>
+
+                <a href="admin-requests.html?status=Pending"
+                   class="stat-card"
+                   style="text-decoration: none; color: inherit; cursor: pointer;">
+
+                    <h3>Pending Requests</h3>
+                    <p id="pendingRequests">0</p>
+
+                </a>
+
+                <a href="admin-requests.html?status=Assigned"
+                   class="stat-card"
+                   style="text-decoration: none; color: inherit; cursor: pointer;">
+
+                    <h3>Assigned Requests</h3>
+                    <p id="assignedRequests">0</p>
+
+                </a>
+
+                <a href="admin-requests.html?status=In Progress"
+                   class="stat-card"
+                   style="text-decoration: none; color: inherit; cursor: pointer;">
+
+                    <h3>In Progress Requests</h3>
+                    <p id="inProgressRequests">0</p>
+
+                </a>
+
+                <a href="admin-requests.html?status=Resolved"
+                   class="stat-card"
+                   style="text-decoration: none; color: inherit; cursor: pointer;">
+
+                    <h3>Completed Requests</h3>
+                    <p id="completedRequests">0</p>
+
+                </a>
+
+                <a href="admin-students.html"
+                   class="stat-card"
+                   style="text-decoration: none; color: inherit; cursor: pointer;">
+
+                    <h3>Total Students</h3>
+                    <p id="totalStudents">0</p>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+            © 2026 CampusConnect |
+            Campus Service Request Management System
+        </footer>
+
+    </main>
+
+</div>
+
+
+<!-- JavaScript -->
+<script src="../js/admin-dashboard.js"></script>
+
+</body>
+</html>

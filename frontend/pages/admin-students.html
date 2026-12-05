@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students | CampusConnect</title>
+    <link rel="stylesheet" href="../css/admin-dashboard.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">CC</div>
+            <h2>CampusConnect</h2>
+        </div>
+
+        <p class="menu-title">ADMIN MENU</p>
+
+        
+<nav>
+    <a href="admin-dashboard.html" class="nav-link">Dashboard</a>
+    <a href="admin-requests.html" class="nav-link">All Requests</a>
+    <a href="admin-students.html" class="nav-link active">Students</a>
+    <a href="admin-technicians.html" class="nav-link">Technicians</a>
+    <a href="admin-reviews.html" class="nav-link">⭐ Ratings & Reviews</a>
+</nav>
+
+
+        <button id="logoutBtn" class="logout-btn">Logout</button>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Registered Students</h1>
+                <p>Campus Service Request Management System</p>
+            </div>
+
+            <div class="admin-info">
+                <div class="avatar" id="adminAvatar">A</div>
+                <span id="adminName">Admin</span>
+            </div>
+        </header>
+
+        <section class="content-card">
+            <h2>All Registered Students</h2>
+            <p>View registered student information.</p>
+
+            <div id="studentList">
+                Loading students...
+            </div>
+        </section>
+
+        <footer>
+            © 2026 CampusConnect | Campus Service Request Management System
+        </footer>
+
+    </main>
+</div>
+
+<script src="../js/admin-dashboard.js"></script>
+
+</body>
+</html>

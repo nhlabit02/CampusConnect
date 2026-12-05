@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request Analytics | CampusConnect</title>
+
+    <link rel="stylesheet" href="../css/dashboard.css">
+
+    <style>
+        .analytics-intro {
+            color: #64748b;
+            font-size: 13px;
+            margin-top: 8px;
+        }
+
+        .analytics-stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .analytics-card {
+            padding: 22px;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+        }
+
+        .analytics-card h3 {
+            color: #64748b;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .analytics-card h2 {
+            margin-top: 12px;
+            font-size: 30px;
+            color: #1e293b;
+        }
+
+        .analytics-card.total h2 {
+            color: #2563eb;
+        }
+
+        .analytics-card.pending h2 {
+            color: #d97706;
+        }
+
+        .analytics-card.completed h2 {
+            color: #16a34a;
+        }
+
+        .analytics-card.rated h2 {
+            color: #9333ea;
+        }
+
+        .chart-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .chart-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 22px;
+            min-height: 250px;
+        }
+
+        .chart-card h2 {
+            font-size: 17px;
+            color: #1e293b;
+            margin-bottom: 12px;
+        }
+
+        .chart-placeholder {
+            min-height: 170px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #94a3b8;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        .analytics-message {
+            margin-top: 15px;
+            font-size: 14px;
+            color: #64748b;
+        }
+
+        @media (max-width: 768px) {
+            .analytics-stats {
+                grid-template-columns: 1fr;
+            }
+
+            .chart-section {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">CC</div>
+                <h2>CampusConnect</h2>
+            </div>
+
+            <p class="menu-title">MAIN MENU</p>
+
+            <nav>
+                <a href="dashboard.html" class="nav-link">
+                    Dashboard
+                </a>
+
+                <a href="my-requests.html" class="nav-link">
+                    My Requests
+                </a>
+
+                <a href="new-request.html" class="nav-link">
+                    New Request
+                </a>
+
+                <a href="my-profile.html" class="nav-link">
+                    My Profile
+                </a>
+
+                <!-- Request Analytics -->
+                <a href="request-analytics.html" class="nav-link active">
+                    📊 Request Analytics
+                </a>
+
+                <a href="rate-review.html" class="nav-link">
+                    ⭐ Rate & Review
+                </a>
+
+                <a href="my-reviews.html" class="nav-link">
+                    ⭐ My Ratings & Reviews
+                </a>
+
+                <a href="notifications.html" class="nav-link">
+                    🔔 Notifications
+                </a>
+            </nav>
+
+            <button id="logoutBtn" class="logout-btn">
+                Logout
+            </button>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div>
+                    <h1>Request Analytics</h1>
+                    <p class="analytics-intro">
+                        Analyze your service request activities and ratings.
+                    </p>
+                </div>
+
+                <div class="user-info">
+                    <div class="avatar" id="userAvatar">S</div>
+                    <span id="topUserName">Student</span>
+                </div>
+
+            </header>
+
+            <!-- Analytics Statistics -->
+            <section class="analytics-stats">
+
+                <div class="analytics-card total">
+                    <h3>Total Requests</h3>
+                    <h2 id="totalRequests">0</h2>
+                </div>
+
+                <div class="analytics-card pending">
+                    <h3>Pending Requests</h3>
+                    <h2 id="pendingRequests">0</h2>
+                </div>
+
+                <div class="analytics-card completed">
+                    <h3>Completed Requests</h3>
+                    <h2 id="completedRequests">0</h2>
+                </div>
+
+                <div class="analytics-card rated">
+                    <h3>Rated Requests</h3>
+                    <h2 id="ratedRequests">0</h2>
+                </div>
+
+            </section>
+
+            <!-- Charts -->
+            <section class="chart-section">
+
+                <div class="chart-card">
+                    <h2>Request Status Distribution</h2>
+
+                    <div id="statusChart" class="chart-placeholder">
+                        Chart will appear here.
+                    </div>
+                </div>
+
+                <div class="chart-card">
+                    <h2>Rating Progress</h2>
+
+                    <div id="ratingChart" class="chart-placeholder">
+                        Chart will appear here.
+                    </div>
+                </div>
+
+            </section>
+
+            <p id="analyticsMessage" class="analytics-message"></p>
+
+            <footer>
+                © 2026 CampusConnect |
+                Campus Service Request Management System
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="../js/request-analytics.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ratings & Reviews | CampusConnect</title>
+
+    <link rel="stylesheet" href="../css/admin-dashboard.css">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">CC</div>
+            <h2>CampusConnect</h2>
+        </div>
+
+        <p class="menu-title">ADMIN MENU</p>
+
+        <nav>
+
+            <a href="admin-dashboard.html" class="nav-link">
+                Dashboard
+            </a>
+
+            <a href="admin-requests.html" class="nav-link">
+                All Requests
+            </a>
+
+            <a href="admin-students.html" class="nav-link">
+                Students
+            </a>
+
+            <a href="admin-technicians.html" class="nav-link">
+                Technicians
+            </a>
+
+            <a href="admin-reviews.html" class="nav-link active">
+                ⭐ Ratings & Reviews
+            </a>
+
+        </nav>
+
+        <button id="logoutBtn" class="logout-btn">
+            Logout
+        </button>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Topbar -->
+        <header class="topbar">
+
+            <div>
+                <h1>Ratings & Reviews</h1>
+                <p>View feedback submitted by students.</p>
+            </div>
+
+            <div class="admin-info">
+                <div class="avatar" id="adminAvatar">A</div>
+                <span id="adminName">Admin</span>
+            </div>
+
+        </header>
+
+
+        <!-- Review Statistics -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <h3>Total Reviews</h3>
+                <p id="totalReviews">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Average Rating</h3>
+                <p id="averageRating">0.0 / 5</p>
+            </div>
+
+        </section>
+
+
+        <!-- All Reviews -->
+        <section class="content-card">
+
+            <div class="section-heading">
+                <h2>Student Feedback</h2>
+
+                <p>
+                    All ratings and reviews submitted for completed
+                    service requests.
+                </p>
+            </div>
+
+            <div id="adminReviewsList" class="request-list">
+
+                <div class="empty-state">
+                    <h3>Loading Reviews...</h3>
+                </div>
+
+            </div>
+
+            <p id="adminReviewsMessage" class="request-message"></p>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+            © 2026 CampusConnect |
+            Campus Service Request Management System
+        </footer>
+
+    </main>
+
+</div>
+
+
+<script src="../js/admin-reviews.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration | CampusConnect</title>
+    <link rel="stylesheet" href="../css/register.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="register-card">
+
+            <div class="brand">
+                <div class="brand-icon">CC</div>
+                <h1>CampusConnect</h1>
+                <p>Campus Service Request Management System</p>
+            </div>
+
+            <div class="form-heading">
+                <h2>Create Student Account</h2>
+                <p>Register to access campus services</p>
+            </div>
+
+            <form id="registerForm">
+
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName"
+                        placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="studentId">Student ID</label>
+                    <input type="text" id="studentId"
+                        placeholder="Enter your student ID" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">University Email</label>
+                    <input type="email" id="email"
+                        placeholder="Enter your university email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password"
+                        placeholder="Create a password"
+                        minlength="8" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input type="password" id="confirmPassword"
+                        placeholder="Confirm your password" required>
+                </div>
+
+                <p id="message" class="message"></p>
+
+                <button type="submit" class="register-btn">
+                    Create Account
+                </button>
+
+            </form>
+
+            <p class="login-link">
+                Already have an account?
+                <a href="login.html">Login</a>
+            </p>
+
+            <p class="footer-text">
+                © 2026 CampusConnect
+            </p>
+
+        </div>
+    </div>
+
+    <script src="../js/register.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rate & Review | CampusConnect</title>
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">CC</div>
+                <h2>CampusConnect</h2>
+            </div>
+
+            <p class="menu-title">MAIN MENU</p>
+
+            <nav>
+                <a href="dashboard.html" class="nav-link">
+                    Dashboard
+                </a>
+
+                <a href="my-requests.html" class="nav-link">
+                    My Requests
+                </a>
+
+                <a href="new-request.html" class="nav-link">
+                    New Request
+                </a>
+
+                <a href="my-profile.html" class="nav-link">
+                    My Profile
+                </a>
+
+                <!-- Request Analytics -->
+                <a href="request-analytics.html" class="nav-link">
+                    📊 Request Analytics
+                </a>
+
+                <a href="rate-review.html" class="nav-link active">
+                    ⭐ Rate & Review
+                </a>
+
+                <a href="my-reviews.html" class="nav-link">
+                    ⭐ My Ratings & Reviews
+                </a>
+
+                <a href="notifications.html"
+    class="nav-link notification-sidebar-btn">
+
+    <span>🔔 Notifications</span>
+
+    <span id="notificationCountSidebar"
+        class="notification-count-sidebar">0</span>
+
+</a>
+            </nav>
+
+            <button id="logoutBtn" class="logout-btn">
+                Logout
+            </button>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div>
+                    <h1>Rate & Review</h1>
+                    <p>Share your experience with completed service requests.</p>
+                </div>
+
+                <div class="user-info">
+                    <div class="avatar" id="userAvatar">S</div>
+                    <span id="topUserName">Student</span>
+                </div>
+
+            </header>
+
+            <!-- Page Information -->
+            <section class="content-card">
+
+                <div class="section-heading">
+                    <h2>Requests Waiting for Your Review</h2>
+                    <p>
+                        Rate and review the service after your request
+                        has been resolved.
+                    </p>
+                </div>
+
+                <div id="reviewRequestList" class="request-list">
+
+                    <div class="empty-state">
+                        <h3>Loading Requests...</h3>
+                    </div>
+
+                </div>
+
+                <p id="reviewRequestMessage" class="request-message"></p>
+
+            </section>
+
+            <footer>
+                © 2026 CampusConnect |
+                Campus Service Request Management System
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="../js/rate-review.js"></script>
+
+</body>
+</html>
